@@ -81,6 +81,14 @@ code {
   text-transform: uppercase;
 }
 .top nav a:hover { color: var(--chalk); }
+.top nav a.btn {
+  color: var(--pine);
+  font-family: var(--sans);
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.top nav a.btn:hover { color: var(--pine); background: var(--chalk); }
 
 /* buttons */
 .btn {
@@ -262,8 +270,7 @@ h3 { font-size: 21px; line-height: 1.25; margin: 0 0 8px; font-weight: 700; }
 .doc li { margin: 6px 0; }
 .note {
   background: var(--moss);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--lilac);
+  border: 1px solid var(--lilac);
   border-radius: 10px;
   padding: 16px 20px;
   margin: 24px 0;
