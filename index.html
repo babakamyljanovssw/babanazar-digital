@@ -3,187 +3,254 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reel Engine · animated reels from one idea</title>
+<title>Reel Engine · one idea in, a finished reel out</title>
 <meta name="description" content="Reel Engine is a folder you open in Claude Code. Type one idea and get a voiced, captioned, animated vertical reel, checked frame by frame before you see it. $29, one-time.">
-<meta property="og:title" content="Reel Engine · animated reels from one idea">
-<meta property="og:description" content="One idea in. A voiced, captioned, animated reel out, checked frame by frame before you see it.">
-<meta property="og:image" content="assets/sample-poster.jpg">
-<meta name="theme-color" content="#0d1f1a">
+<meta property="og:title" content="Reel Engine · one idea in, a finished reel out">
+<meta property="og:description" content="Type one idea. Get a voiced, captioned, animated reel, checked frame by frame before you see it.">
+<meta property="og:image" content="https://babakamyljanovssw.github.io/reel-engine/assets/reels/canal-lock.jpg">
+<meta name="theme-color" content="#f4f6f1">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5 20 12l-7.2 1.6L9.6 21z" fill="#b69cff"/></svg>Reel Engine</a>
-    <nav>
-      <a class="hide-sm" href="#what-you-get">What you get</a>
-      <a class="hide-sm" href="#faq">FAQ</a>
-      <a class="btn small buy" href="https://babanazar.gumroad.com/l/reel-engine">Buy · $29</a>
+<div class="sheet">
+
+<header class="titleblock">
+  <div class="tb-row">
+    <a class="wordmark" href="index.html" aria-label="Reel Engine, home">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="23" rx="3" fill="none" stroke="#2b2d2b" stroke-width="2"/><circle cx="8" cy="6.5" r="1.6" fill="#2b2d2b"/><circle cx="18" cy="6.5" r="1.6" fill="#2b2d2b"/><path d="M5 11h16M5 15.5h16M5 20h9" stroke="#8fbcb0" stroke-width="1.6"/><path d="M15.5 19.5c1.5-1 3.6-1.2 5-.2" fill="none" stroke="#b02e24" stroke-width="2" stroke-linecap="round"/></svg>
+      Reel Engine
+    </a>
+    <nav class="fields" aria-label="Sections">
+      <div class="field hide-md"><small>Studio</small><span>Motion of Things</span></div>
+      <a class="field" href="#reels"><small>Scene 2</small>Seven reels</a>
+      <a class="field" href="#how"><small>Scene 3</small>How it goes</a>
+      <a class="field" href="#checks"><small>Scene 4</small>Self-review</a>
+      <a class="field" href="#get"><small>Scene 5</small>What you get</a>
+      <a class="field" href="#faq"><small>Scene 6</small>FAQ</a>
     </nav>
+    <div class="tb-buy">
+      <span class="tb-price">$29</span>
+      <a class="btn small buy" href="https://babanazar.gumroad.com/l/reel-engine">Buy</a>
+    </div>
+  </div>
+  <div class="colheads" aria-hidden="true">
+    <span>Frm</span><span>Dialogue</span><span>Action</span><span>Sound</span><span class="notes-h">Notes</span>
   </div>
 </header>
 
-<main>
-  <div class="hero">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow">For Claude Code · Mac, Windows, Linux</p>
-        <h1>Type one idea.<br>Get a finished <em>vertical reel.</em></h1>
-        <p class="lede">Reel Engine is a folder you open in Claude Code. You say what the reel is about; Claude writes the script, gives it a voice, draws and animates every scene in code, times each caption and sound to the spoken word, and renders a 1080×1920 video ready for Instagram, TikTok or YouTube Shorts.</p>
-        <div class="buy-row">
-          <a class="btn buy" href="https://babanazar.gumroad.com/l/reel-engine">Buy Reel Engine</a>
-          <div class="price">$29<small>One-time payment · instant download</small></div>
-        </div>
-        <p class="fine">You receive a .zip download by email right after payment, and it stays in your customer portal. Updates to version 1 are included. <a href="refund.html">7-day refund</a> if it won't install or run.</p>
+<main id="main">
+
+  <!-- Scene 1: the hook -->
+  <section class="scene" id="top" aria-labelledby="hook">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 1</span></div>
+    <div class="cell dialogue">
+      <h1 id="hook"><span data-cue="type">Type</span> one <span class="circled" data-cue="idea">idea.<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path class="pencil-red" pathLength="1" d="M30 18 C70 4 160 4 188 30 C204 52 176 88 104 92 C40 95 6 78 8 52 C10 30 40 14 84 10"/></svg></span><br>Get a finished <span data-cue="reel">reel.</span></h1>
+      <p class="lede">Reel Engine is a folder you open in Claude Code. You say what the reel is about. It writes the script, gives it a voice, animates every scene, times each caption and sound to the spoken word, and checks every frame before you see it.</p>
+      <div class="buy-row">
+        <a class="btn buy" href="https://babanazar.gumroad.com/l/reel-engine">Buy Reel Engine <span class="price">$29</span></a>
       </div>
-      <figure class="phone">
-        <video src="assets/sample-reel.mp4" poster="assets/sample-poster.jpg" controls playsinline preload="none"></video>
-        <figcaption>Sample reel · made with Reel Engine</figcaption>
+      <p class="terms-line">One-time payment · a .zip by email, kept in your customer portal · <a href="refund.html">7-day refund</a> if it won’t run</p>
+    </div>
+    <div class="cell action">
+      <figure class="panel hero-panel">
+        <div class="frame">
+          <video id="hero-video" src="assets/reels/canal-lock.mp4" poster="assets/reels/canal-lock.jpg" muted loop playsinline preload="metadata" aria-label="Sample reel: How does a boat climb a hill?"></video>
+          <button class="sound-toggle" type="button" aria-pressed="false" data-video="hero-video">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path class="waves" d="M11 5.5c1 .8 1 4.2 0 5M12.8 4c2 1.6 2 6.4 0 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <span>Sound on</span>
+          </button>
+        </div>
+        <figcaption><span>How does a boat climb a hill?</span><span class="mono">45 s</span></figcaption>
       </figure>
     </div>
-  </div>
+    <div class="cell sound">
+      <p class="cue" data-word="type"><span><span class="tag"><svg viewBox="0 0 18 18" aria-hidden="true"><path class="pencil-red" d="M2 9h5M9 3v12M12 6v6M15 8v2"/></svg><b>Voice</b><span class="on">on “Type”</span></span><span class="what">Voiced on your computer, no subscription.</span></span></p>
+      <p class="cue" data-word="idea"><span><span class="tag"><svg viewBox="0 0 18 18" aria-hidden="true"><path class="pencil-red" d="M3 14L9 4l6 10"/></svg><b>Pop</b><span class="on">on “idea”</span></span><span class="what">Lands on its word, timed from the recording.</span></span></p>
+      <p class="cue" data-word="reel"><span><span class="tag"><svg viewBox="0 0 18 18" aria-hidden="true"><path class="pencil-red" d="M2 12c4-8 10-8 14 0"/></svg><b>Master</b><span class="on">to “reel”</span></span><span class="what">−14 LUFS, the level Instagram expects.</span></span></p>
+    </div>
+    <div class="cell notes">
+      <p class="note">This reel was made with Reel Engine: <strong>1.9K plays</strong> on Instagram and <strong>1,309 views</strong> on YouTube.<span class="stamp">Public counts, 6 Dec 2026</span></p>
+      <p class="note hide-sm">You approve a storyboard before anything renders.</p>
+      <p class="note hide-sm">Runs on Mac, Windows and Linux.</p>
+    </div>
+  </section>
 
-  <section>
-    <div class="wrap">
-      <h2>What makes it different</h2>
-      <div class="cards">
-        <div class="card">
-          <p class="tag">Storyboard first</p>
-          <h3>You approve every scene before it's rendered</h3>
-          <p>Each scene comes with its still, caption and sound. Say yes, or say what to change.</p>
-        </div>
-        <div class="card">
-          <p class="tag">Self-review</p>
-          <h3>It watches its own video</h3>
-          <p>After rendering, it checks the whole reel at four frames a second for empty frames, overlapping or clipped text, frozen scenes and text too small for a phone. It fixes what it finds, then shows you.</p>
-        </div>
-        <div class="card">
-          <p class="tag">Local voice</p>
-          <h3>No voice subscription</h3>
-          <p>The voice, captions and rendering all run on your own computer.</p>
-        </div>
-        <div class="card">
-          <p class="tag">In sync</p>
-          <h3>Picture and voice land together</h3>
-          <p>Each graphic fires on a word of the script, timed from the recording itself.</p>
-        </div>
-        <div class="card">
-          <p class="tag">Gets better</p>
-          <h3>It learns from every reel</h3>
-          <p>Every defect found in a reel is fixed in the engine and logged, so it doesn't come back.</p>
-        </div>
+  <!-- Scene 2: the reels -->
+  <section class="scene" id="reels" aria-labelledby="reels-h">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 2</span></div>
+    <div class="cell wide">
+      <h2 id="reels-h">Seven reels, all made with Reel Engine</h2>
+      <p>3D explainers, tool demos and stories, each from one sentence. Tap one to play it with sound.</p>
+      <div class="reels">
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/canal-lock.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/canal-lock.mp4" aria-label="Play: How does a boat climb a hill?"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>How does a boat climb a hill?</h3><span class="mono">3D explainer · 45 s</span><span class="views">1.9K plays · 1,309 YouTube views</span></figcaption>
+        </figure>
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/qanat.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/qanat.mp4" aria-label="Play: Why dig a tunnel instead of a well?"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>Why dig a tunnel instead of a well?</h3><span class="mono">3D explainer · 50 s</span></figcaption>
+        </figure>
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/security-audit.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/security-audit.mp4" aria-label="Play: A skill that doubts its own findings"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>A skill that doubts its own findings</h3><span class="mono">Tool demo · 56 s</span></figcaption>
+        </figure>
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/artifact-apps.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/artifact-apps.mp4" aria-label="Play: From chat to app"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>From chat to app</h3><span class="mono">Tool demo · 48 s</span></figcaption>
+        </figure>
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/first-skill.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/first-skill.mp4" aria-label="Play: Make your first skill"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>Make your first skill</h3><span class="mono">How-to · 48 s</span></figcaption>
+        </figure>
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/impeccable.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/impeccable.mp4" aria-label="Play: One skill fixes AI design"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>One skill fixes AI design</h3><span class="mono">Showcase · 55 s</span></figcaption>
+        </figure>
+        <figure class="panel reel">
+          <div class="frame"><img src="assets/reels/animated-reels.jpg" alt="" loading="lazy" width="540" height="960"><button class="play" type="button" data-src="assets/reels/animated-reels.mp4" aria-label="Play: Animated reels from one sentence"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3l14 8-14 8z" fill="#b02e24"/></svg></span></button></div>
+          <figcaption><h3>Animated reels from one sentence</h3><span class="mono">Story · 36 s</span></figcaption>
+        </figure>
+      </div>
+      <div class="channels">
+        <a href="https://www.instagram.com/motion_of_things/"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="2" y="2" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="9" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="13.2" cy="4.8" r="1" fill="currentColor"/></svg>More on Instagram, motion_of_things</a>
+        <a href="https://www.youtube.com/@motionofthings"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="3.5" width="15" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 6.5v5l4.2-2.5z" fill="currentColor"/></svg>More on YouTube, @motionofthings</a>
       </div>
     </div>
   </section>
 
-  <section id="what-you-get">
-    <div class="wrap two">
-      <div>
-        <h2>What you get</h2>
-        <ul class="list">
-          <li><strong>The engine:</strong> story → voice → captions → scenes → storyboard → render → mastered MP4 at −14 LUFS, the loudness Instagram expects</li>
-          <li><strong><span class="num">75</span> scene components</strong> (dials, code windows, repository and source cards, system diagrams, phones, TVs, 3D worlds and more) and a guide for making new ones</li>
-          <li><strong><span class="num">6</span> Claude Code skills:</strong> make a reel, post-reel retro, topic research, post kit (caption, hashtags, cover), posting to Instagram and YouTube through their official APIs only after you approve the exact post, and a weekly review</li>
-          <li><strong>Example stories</strong> with a finished example reel, and a story template</li>
-          <li><strong>A brand sheet</strong> with measured pacing rules, and a <code>brand.json</code> to switch to your own colours and fonts</li>
-          <li><strong>One-command setup</strong> and a setup check that names anything missing and how to fix it</li>
-          <li><strong><span class="num">107</span> regression tests</strong>, a changelog, an improvement log, and every update to version 1</li>
-        </ul>
-      </div>
-      <div>
-        <h2>What you need</h2>
-        <ul class="list">
-          <li>A Mac, Windows or Linux computer</li>
-          <li>Claude Code with a paid Claude plan (sold separately by Anthropic)</li>
-          <li>Node.js 22+, Python 3.10+ and FFmpeg: one install command each, and <code>setup.sh</code> tells you the one for your system</li>
-          <li>About 3 GB of free disk space</li>
-        </ul>
-        <h2 style="margin-top:44px">How it goes</h2>
-        <ol class="steps">
-          <li>Unzip, open the folder in Claude Code, and run <code>bash setup.sh</code> (about ten minutes, once).</li>
-          <li>"Make a reel about why airplane food tastes bland."</li>
-          <li>Read the storyboard. Say yes, or say what to change.</li>
-          <li>Claude renders, reviews and exports. Your video is in <code>Exports/</code>.</li>
-        </ol>
+  <!-- Scene 3: how it goes -->
+  <section class="scene" id="how" aria-labelledby="how-h">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 3</span></div>
+    <div class="cell wide">
+      <h2 id="how-h">From one sentence to a finished reel</h2>
+      <p>You talk to Claude in plain words. No editing software and no code to write.</p>
+    </div>
+    <div class="trow">
+      <div class="said"><span class="who">You run, once</span><code>bash setup.sh</code></div>
+      <div>Installs the local voice, the captioning and the renderer, then checks that everything works.</div>
+      <div class="time">About 10 min, once</div>
+      <div></div>
+    </div>
+    <div class="trow">
+      <div class="said"><span class="who">You say</span><q>Make a reel about why airplane food tastes bland.</q></div>
+      <div>Claude writes the script and a storyboard: a still, a caption and a sound for every beat.</div>
+      <div class="time">Minutes</div>
+      <div></div>
+    </div>
+    <div class="trow">
+      <div class="said"><span class="who">You say</span><q>Yes.</q> Or what to change.</div>
+      <div>It voices the script, animates every scene in code and renders a 1080×1920 video.</div>
+      <div class="time">1–2 min to render a 55 s reel on an M4 Mac</div>
+      <div></div>
+    </div>
+    <div class="trow">
+      <div class="said"><span class="who">You get</span>A finished MP4 in <code>Exports/</code></div>
+      <div>Watched end to end, fixed, mastered to −14 LUFS and ready for Instagram, TikTok or YouTube Shorts.</div>
+      <div class="time">Ready to post</div>
+      <div></div>
+    </div>
+  </section>
+
+  <!-- Scene 4: the self-review -->
+  <section class="scene" id="checks" aria-labelledby="checks-h">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 4</span></div>
+    <div class="cell dialogue">
+      <h2 id="checks-h">It watches its own reel before you do</h2>
+      <p>After rendering, Reel Engine looks at the whole video, four frames every second, transitions included. It fixes what it finds and renders again, then shows you.</p>
+      <p>Every defect it finds is fixed in the engine itself and logged, so the next reel doesn’t repeat it.</p>
+    </div>
+    <div class="cell span3">
+      <ul class="checks" aria-label="What the review checks">
+        <li><svg viewBox="0 0 28 24" aria-hidden="true"><path class="pencil-red" d="M3 13l7 7L25 3"/></svg><span>No empty or black frames</span><span class="val">0 empty</span></li>
+        <li><svg viewBox="0 0 28 24" aria-hidden="true"><path class="pencil-red" d="M3 13l7 7L25 3"/></svg><span>No text that overlaps or runs off the edge</span><span class="val">0 overlaps</span></li>
+        <li><svg viewBox="0 0 28 24" aria-hidden="true"><path class="pencil-red" d="M3 13l7 7L25 3"/></svg><span>No frozen picture held longer than 2.5 seconds</span><span class="val">≤ 2.5 s</span></li>
+        <li><svg viewBox="0 0 28 24" aria-hidden="true"><path class="pencil-red" d="M3 13l7 7L25 3"/></svg><span>No text too small to read on a phone</span><span class="val">≥ 28 px</span></li>
+        <li><svg viewBox="0 0 28 24" aria-hidden="true"><path class="pencil-red" d="M3 13l7 7L25 3"/></svg><span>No two scenes that look the same</span><span class="val">0 repeats</span></li>
+        <li><svg viewBox="0 0 28 24" aria-hidden="true"><path class="pencil-red" d="M3 13l7 7L25 3"/></svg><span>Voice at a natural pace, never sped up</span><span class="val">1.0× pace</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Scene 5: what you get -->
+  <section class="scene" id="get" aria-labelledby="get-h">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 5</span></div>
+    <div class="cell dialogue">
+      <h2 id="get-h">What you get</h2>
+      <ul class="ruled">
+        <li><strong>The engine:</strong> story → voice → captions → scenes → storyboard → render → mastered MP4</li>
+        <li><span class="fig">75</span> <strong>scene components</strong>: dials, code windows, phones, TVs, system diagrams, 3D worlds and more, plus a guide for making new ones</li>
+        <li><span class="fig">6</span> <strong>Claude Code skills</strong>: make a reel, learn from it, research topics, write the caption and hashtags, post to Instagram or YouTube after you approve the exact post, and review the week</li>
+        <li><strong>Example stories</strong> with a finished example reel, and a story template</li>
+        <li><strong>A brand file</strong> to switch to your own colours and fonts</li>
+        <li><strong>One-command setup</strong> and a setup check that names anything missing and how to fix it</li>
+        <li><span class="fig">107</span> <strong>regression tests</strong>, a changelog, and every update to version 1</li>
+      </ul>
+    </div>
+    <div class="cell span3">
+      <h2>What you need</h2>
+      <ul class="ruled">
+        <li>A Mac, Windows or Linux computer</li>
+        <li>Claude Code with a paid Claude plan, sold separately by Anthropic</li>
+        <li>Node.js 22+, Python 3.10+ and FFmpeg: one install command each, and <code>setup.sh</code> tells you yours</li>
+        <li>About 3 GB of free disk space</li>
+      </ul>
+      <p class="note">Each reel costs nothing beyond your Claude plan: the voice, captions and rendering run on your computer.</p>
+    </div>
+  </section>
+
+  <!-- Scene 6: questions -->
+  <section class="scene" id="faq" aria-labelledby="faq-h">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 6</span></div>
+    <div class="cell wide">
+      <h2 id="faq-h">Questions</h2>
+      <div class="faq">
+        <details><summary>Do I need to code?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>No. You talk to Claude in plain words. Setup is one command you paste.</p></div></details>
+        <details><summary>Is it a subscription?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>No. One payment of $29, and updates to version 1 are included. There is nothing to cancel.</p></div></details>
+        <details><summary>How do I get it after paying?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>A download link arrives by email right after payment, and the file stays in your customer portal. It’s one .zip file.</p></div></details>
+        <details><summary>Will my reels look like these?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>They use the same engine and rules. The look comes from a brand file you can change. New topics often need new scenes, which Claude builds, so the first reel on a new subject takes longer than the next.</p></div></details>
+        <details><summary>How long does a reel take?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>Rendering is quick: a 55-second reel builds and renders in one to two minutes on an M4 Mac once its voice is made. Writing the story and any new scenes takes longer; plan a working session for your first reel.</p></div></details>
+        <details><summary>Does it post for me?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>Only when you ask, and only after you approve that exact post. It uses Instagram’s and YouTube’s official APIs with your own account, and your access token stays on your computer.</p></div></details>
+        <details><summary>Can I use the reels for clients?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>Yes. The videos are yours, for you and for paying clients. You may not resell or share the engine itself. See the <a href="terms.html#license">license terms</a>.</p></div></details>
+        <details><summary>Is this made by Anthropic?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>No. It’s an independent tool that runs inside Claude Code, not affiliated with or endorsed by Anthropic.</p></div></details>
+        <details><summary>What if it doesn’t work on my computer?<svg viewBox="0 0 22 22" aria-hidden="true"><path class="pencil-blue" d="M11 3v16M3 11h16"/></svg></summary><div><p>Run <code>node doctor.mjs</code> and send what it prints to <a href="contact.html">support</a>. If I can’t get it running within 7 days of purchase, you get a full refund. See the <a href="refund.html">refund policy</a>.</p></div></details>
       </div>
     </div>
   </section>
 
-  <section id="faq" class="faq">
-    <div class="wrap">
-      <h2>FAQ</h2>
-      <details>
-        <summary>Do I need to code?</summary>
-        <p>No. You talk to Claude in plain words. Setup is one command you paste.</p>
-      </details>
-      <details>
-        <summary>What does each reel cost?</summary>
-        <p>Nothing beyond your Claude plan. The voice, captions and rendering run on your computer.</p>
-      </details>
-      <details>
-        <summary>Is it a subscription?</summary>
-        <p>No. One payment of $29; updates to version 1 are included. There is nothing to cancel.</p>
-      </details>
-      <details>
-        <summary>How do I get it?</summary>
-        <p>Right after payment you receive an email with the download link, and the file stays available in your customer portal. It's a single .zip file.</p>
-      </details>
-      <details>
-        <summary>Will my reels look like the sample?</summary>
-        <p>They use the same engine and rules. The look is set by a brand file you can change. New topics often need new scenes, which Claude builds; the first reel on a new subject takes longer than the next.</p>
-      </details>
-      <details>
-        <summary>How long does a reel take?</summary>
-        <p>Rendering is quick: the 55-second sample builds and renders in one to two minutes on an M4 Mac once its voice is made. Writing the story and any new scenes takes Claude longer; plan on a working session for your first reel.</p>
-      </details>
-      <details>
-        <summary>Windows or Linux?</summary>
-        <p>Yes. Everything Reel Engine uses (Claude Code, Node.js, Python, FFmpeg and the renderer's built-in Chrome) runs on Mac, Windows and Linux, and the setup script installs the rest for you.</p>
-      </details>
-      <details>
-        <summary>Can I use the reels for clients?</summary>
-        <p>Yes. The videos are yours, for you and for paying clients. You may not resell or share the engine itself. See the <a href="terms.html#license">license terms</a>.</p>
-      </details>
-      <details>
-        <summary>Does it post for me?</summary>
-        <p>Only when you ask, and only after you approve that exact post. It uses Instagram's and YouTube's official APIs with your own account; your access token stays on your computer.</p>
-      </details>
-      <details>
-        <summary>Is this made by Anthropic?</summary>
-        <p>No. It is an independent tool that runs inside Claude Code. Not affiliated with or endorsed by Anthropic.</p>
-      </details>
-      <details>
-        <summary>What if it doesn't work?</summary>
-        <p>Run <code>node doctor.mjs</code> and send me what it prints at <a href="contact.html">support</a>. If I can't get it running on your computer within 7 days of purchase, you get a full refund. See the <a href="refund.html">refund policy</a>.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="closing">
-    <div class="wrap">
-      <h2>One idea in. A finished reel out.</h2>
+  <!-- Scene 7: the close -->
+  <section class="scene close" aria-labelledby="close-h">
+    <div class="frm" aria-hidden="true"><span class="sc">SC 7</span></div>
+    <div class="cell wide">
+      <h2 id="close-h">One idea in. A finished reel out.</h2>
       <div class="buy-row">
-        <a class="btn buy" href="https://babanazar.gumroad.com/l/reel-engine">Buy Reel Engine</a>
-        <div class="price">$29<small>One-time · instant download</small></div>
+        <a class="btn buy" href="https://babanazar.gumroad.com/l/reel-engine">Buy Reel Engine <span class="price">$29</span></a>
       </div>
+      <p class="terms-line">One-time payment · a .zip by email, kept in your customer portal · <a href="refund.html">7-day refund</a> if it won’t run</p>
     </div>
   </section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <nav>
+<footer class="foot">
+  <div aria-hidden="true"></div>
+  <div class="inner">
+    <nav aria-label="Policies">
       <a href="index.html">Reel Engine</a>
       <a href="terms.html">Terms of Service</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="refund.html">Refund &amp; Cancellation</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <p>© 2026 Motion of Things. Payments are processed by Dodo Payments, our Merchant of Record. Reel Engine is an independent product, not affiliated with or endorsed by Anthropic. "Claude" and "Claude Code" are trademarks of Anthropic, PBC.</p>
+    <p>© 2026 Motion of Things. Payments are processed by Dodo Payments, our Merchant of Record. Reel Engine is an independent product, not affiliated with or endorsed by Anthropic. “Claude” and “Claude Code” are trademarks of Anthropic, PBC.</p>
   </div>
 </footer>
 
+</div>
+
+<script src="assets/sheet.js" defer></script>
 </body>
 </html>
