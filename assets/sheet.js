@@ -24,7 +24,7 @@
   // Pictures and strips have their own height: pad each out to whole rows,
   // so the text after them lands back on the sheet's rules.
   function snapToRows() {
-    document.querySelectorAll(".hero-panel, .reels").forEach(function (el) {
+    document.querySelectorAll(".hero-panel, .reels, .snap").forEach(function (el) {
       el.style.marginBottom = "";
       var h = el.getBoundingClientRect().height;
       var extra = Math.ceil(h / ROW) * ROW - h;
